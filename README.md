@@ -44,3 +44,9 @@ sudo rm /etc/sudoers.d/preventsleep
 
 - A closed laptop in a bag with sleep disabled gets warm and drains its battery, so keep the low-battery cut-off on.
 - If the app crashes while active, sleep stays disabled until you toggle it again or run `sudo pmset -a disablesleep 0`.
+
+## License
+
+Copyright © 2026 Daniel Grayling. All rights reserved. This is proprietary software: see [LICENSE](LICENSE). It is provided as is, without warranty, and the author accepts no liability for its use.
+
+Keeping a Mac awake with the lid closed can make it run hot and drain the battery. Keep it ventilated and don't leave it running in a bag.
